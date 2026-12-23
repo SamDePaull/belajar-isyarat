@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Belajar Isyarat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Belajar abjad, angka, dan kata BISINDO dan SIBI dengan tangan 3D, lalu berlatih lewat kamera.">
+  <meta name="theme-color" content="#f3f7fc">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='16' height='32' fill='%23e8590c'/%3E%3Crect x='16' width='16' height='32' fill='%231c6fd4'/%3E%3Cpath d='M10 24V9a2 2 0 0 1 4 0v7V7a2 2 0 0 1 4 0v9V9a2 2 0 0 1 4 0v11a6 6 0 0 1-6 6h-2a4 4 0 0 1-4-2z' fill='white'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/gaya.css">
+  <script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+  } }
+  </script>
+</head>
+<body>
+  <a class="lompat" href="#isi">Langsung ke isi</a>
+  <header class="atas">
+    <a class="merek" href="#/">Belajar Isyarat</a>
+    <nav aria-label="Menu utama">
+      <a href="#/kamus">Kamus</a><a href="#/latihan">Latihan</a><a href="#/eja">Eja</a><a href="#/kuis">Kuis</a>
+    </nav>
+    <div class="sakelar" role="group" aria-label="Sistem isyarat">
+      <button data-sistem="bisindo">BISINDO</button><button data-sistem="sibi">SIBI</button>
+    </div>
+  </header>
+  <main id="isi" tabindex="-1"><p class="muat">Memuat pelajaran...</p></main>
+  <footer class="bawah"><a href="#/tentang">Sumber data, privasi, dan batasan</a></footer>
+  <noscript>Aplikasi ini membutuhkan JavaScript.</noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
