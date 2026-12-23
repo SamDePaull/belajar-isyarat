@@ -81,3 +81,11 @@ Rumus fitur ditulis dua kali dan harus tetap sama: `alat/fitur.py` dengan `js/ke
 | [Dataset SIBI](https://www.kaggle.com/datasets/zakiahmadbasyary/dataset-sibi) | huruf dan kata SIBI | CC BY-SA 4.0 |
 
 Data dari foto dan video sudah diubah menjadi titik tangan. **Karena WL-BISINDO berlisensi non-komersial, aplikasi ini tidak boleh dipakai untuk tujuan komersial.**
+
+## Lisensi
+
+- **Kode:** [MIT](LICENSE).
+- **Data dan model hasil latihan di `data/`:** mengikuti lisensi datasetnya, lihat [data/LICENSE.md](data/LICENSE.md). `kata.json` hanya untuk pemakaian non-komersial.
+- **Model MediaPipe di `model/`:** milik Google, Apache 2.0.
+
+Kodenya boleh dipakai ulang untuk apa saja, tetapi aplikasi utuh beserta datanya tidak boleh dipakai untuk tujuan komersial.
